@@ -1,0 +1,39 @@
+@noun
+karachi
+city of lights
+economic hub of pakistan
+#
+london
+gracefull evenings
+#
+@adjective
+eloquent
+fluent or persuasive in speaking or writing
+#
+harsh
+cruel or unpleasantly rough
+cruel or unpleasantly rough
+#
+luminious
+brighter or shining
+brighter or shining
+#
+@pronoun
+she
+use for women
+#
+@verb
+give up
+to surrender or quit
+#
+look after
+to take care of
+take care or handle something
+#
+pick up
+to lift or gather something
+#
+@conjunction
+and
+to combine two sentences or phrases
+#
